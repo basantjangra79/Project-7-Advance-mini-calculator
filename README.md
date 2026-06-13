@@ -121,7 +121,7 @@ advance-mini-calculator/
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/basantjangra79/advance-mini-calculator.git
+git clone https://github.com/basantjangra79/Project-7-Advance-mini-calculator.git
 ```
 
 ### 2. Open Project Folder
